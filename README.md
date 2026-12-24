@@ -121,6 +121,7 @@ My LeetCode solutions in Python Visibility:
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3833-count-dominant-indices](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3833-count-dominant-indices) |
 | [3838-weighted-word-mapping](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3838-weighted-word-mapping) |
+| [3861-minimum-capacity-box](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3861-minimum-capacity-box) |
 | [3866-first-unique-even-element](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
