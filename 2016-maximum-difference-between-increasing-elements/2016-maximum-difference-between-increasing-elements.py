@@ -1,11 +1,12 @@
 class Solution:
     def maximumDifference(self, nums: list[int]) -> int:
-        maxi=[]
-        for i in range(len(nums)):
-            for j in range(len(nums)):
-                if j>i and nums[i]<nums[j]:
-                    maxi.append(nums[j]-nums[i])
-        if maxi:
-            return max(maxi)
-        return -1        
+        maxi=0
+        small=nums[0]
+        for i in nums:
+            if small>i:
+                small=i
+            maxi=max(maxi,i-small)  
+        if maxi>0:
+            return maxi
+        return -1    
         
