@@ -121,6 +121,7 @@ My LeetCode solutions in Python Visibility:
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3833-count-dominant-indices](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3833-count-dominant-indices) |
 | [3838-weighted-word-mapping](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3838-weighted-word-mapping) |
+| [3866-first-unique-even-element](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3978-unique-middle-element](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3978-unique-middle-element) |
@@ -174,6 +175,7 @@ My LeetCode solutions in Python Visibility:
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3606-coupon-code-validator) |
+| [3866-first-unique-even-element](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Bit Manipulation
 |  |
@@ -418,6 +420,7 @@ My LeetCode solutions in Python Visibility:
 | [3467-transform-array-by-parity](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3866-first-unique-even-element](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 | [3978-unique-middle-element](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3978-unique-middle-element) |
 ## Stack
 |  |
