@@ -115,6 +115,7 @@ My LeetCode solutions in Python Visibility:
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2899-last-visited-integers](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2899-last-visited-integers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3028-ant-on-the-boundary](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3452-sum-of-good-numbers](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3452-sum-of-good-numbers) |
@@ -354,6 +355,7 @@ My LeetCode solutions in Python Visibility:
 | [2149-rearrange-array-elements-by-sign](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2899-last-visited-integers](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2899-last-visited-integers) |
+| [3028-ant-on-the-boundary](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3174-clear-digits](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3174-clear-digits) |
 | [3271-hash-divided-string](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3271-hash-divided-string) |
 | [3360-stone-removal-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
@@ -463,6 +465,7 @@ My LeetCode solutions in Python Visibility:
 | [0209-minimum-size-subarray-sum](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
+| [3028-ant-on-the-boundary](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3028-ant-on-the-boundary) |
 | [3707-equal-score-substrings](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3707-equal-score-substrings) |
 ## Union-Find
 |  |
