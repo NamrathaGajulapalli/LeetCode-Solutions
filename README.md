@@ -122,6 +122,7 @@ My LeetCode solutions in Python Visibility:
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3606-coupon-code-validator](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3606-coupon-code-validator) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3745-maximize-expression-of-three-elements](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 | [3833-count-dominant-indices](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3833-count-dominant-indices) |
 | [3838-weighted-word-mapping](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -400,6 +401,7 @@ My LeetCode solutions in Python Visibility:
 | [3467-transform-array-by-parity](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3606-coupon-code-validator) |
+| [3745-maximize-expression-of-three-elements](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 | [3842-toggle-light-bulbs](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
@@ -518,6 +520,7 @@ My LeetCode solutions in Python Visibility:
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3745-maximize-expression-of-three-elements](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -565,6 +568,7 @@ My LeetCode solutions in Python Visibility:
 | ------- |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
 | [3833-count-dominant-indices](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3833-count-dominant-indices) |
 ## Binary Indexed Tree
 |  |
