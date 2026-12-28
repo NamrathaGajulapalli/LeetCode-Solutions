@@ -219,6 +219,7 @@ My LeetCode solutions in Python Visibility:
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [1025-divisor-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1025-divisor-game) |
 ## Linked List
 |  |
 | ------- |
@@ -257,6 +258,7 @@ My LeetCode solutions in Python Visibility:
 | [0504-base-7](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0504-base-7) |
 | [0728-self-dividing-numbers](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1025-divisor-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1025-divisor-game) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -591,4 +593,16 @@ My LeetCode solutions in Python Visibility:
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
