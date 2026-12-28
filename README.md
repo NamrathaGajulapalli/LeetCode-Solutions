@@ -269,6 +269,7 @@ My LeetCode solutions in Python Visibility:
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3894-traffic-signal-color](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3959-check-good-integer) |
 | [3996-even-number-of-knight-moves](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3996-even-number-of-knight-moves) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -365,6 +366,7 @@ My LeetCode solutions in Python Visibility:
 | [3842-toggle-light-bulbs](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Sorting
 |  |
 | ------- |
