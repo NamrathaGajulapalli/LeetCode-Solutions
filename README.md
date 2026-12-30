@@ -267,6 +267,7 @@ My LeetCode solutions in Python Visibility:
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [3280-convert-date-to-binary](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3280-convert-date-to-binary) |
 | [3360-stone-removal-game](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -336,6 +337,7 @@ My LeetCode solutions in Python Visibility:
 | [3210-find-the-encrypted-string](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3210-find-the-encrypted-string) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3271-hash-divided-string](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3271-hash-divided-string) |
+| [3280-convert-date-to-binary](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3280-convert-date-to-binary) |
 | [3330-find-the-original-typed-string-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3330-find-the-original-typed-string-i) |
 | [3340-check-balanced-string](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3340-check-balanced-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
