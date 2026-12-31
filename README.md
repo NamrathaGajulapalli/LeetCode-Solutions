@@ -627,4 +627,8 @@ My LeetCode solutions in Python Visibility:
 | ------- |
 | [0620-not-boring-movies](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1068-product-sales-analysis-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
