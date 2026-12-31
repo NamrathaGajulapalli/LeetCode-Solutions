@@ -625,5 +625,6 @@ My LeetCode solutions in Python Visibility:
 ## Database
 |  |
 | ------- |
+| [0620-not-boring-movies](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1068-product-sales-analysis-i) |
 <!---LeetCode Topics End-->
