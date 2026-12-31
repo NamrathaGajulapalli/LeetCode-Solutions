@@ -622,4 +622,8 @@ My LeetCode solutions in Python Visibility:
 |  |
 | ------- |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+## Database
+|  |
+| ------- |
+| [1068-product-sales-analysis-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1068-product-sales-analysis-i) |
 <!---LeetCode Topics End-->
