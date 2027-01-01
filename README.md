@@ -628,6 +628,7 @@ My LeetCode solutions in Python Visibility:
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0182-duplicate-emails) |
+| [0596-classes-with-at-least-5-students](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/1068-product-sales-analysis-i) |
 ## Graph Theory
