@@ -9,12 +9,12 @@ class Solution:
     def guessNumber(self, n: int) -> int:
         high=n+1
         low=1
-        while low<high:
+        while low<=high:
             mid=(low+high)//2
-            if guess(mid)==-1:
+            if guess(mid)==0:
+                return mid
+            elif guess(mid)==-1:
                 high=mid
-            elif guess(mid)==1:
-                low=mid+1
             else:
-                return mid        
+                low=mid+1        
         
