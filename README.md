@@ -632,6 +632,7 @@ My LeetCode solutions in Python Visibility:
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0175-combine-two-tables) |
 | [0182-duplicate-emails](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0182-duplicate-emails) |
 | [0596-classes-with-at-least-5-students](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/NamrathaGajulapalli/LeetCode-Solutions/tree/master/0620-not-boring-movies) |
